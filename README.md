@@ -35,7 +35,6 @@ diva-index/
 ├── leaderboard.html         # Universal Dynamic Leaderboard View
 ├── sitemap.xml              # SEO Sitemap
 ├── robots.txt               # Crawler Instructions
-├── .nojekyll                # GitHub Pages Static Bypass
 ├── assets/
 │   ├── css/
 │   │   ├── style.css        # Editorial Dark Theme, Cards, Pagination & Footers
@@ -48,8 +47,6 @@ diva-index/
 │   │   ├── pages.js         # Selection Lists & Leaderboard Renderer
 │   │   └── modal.js         # Details View Modal Controller
 │   └── images/
-│       ├── favicon.svg      # Brand Favicon
-│       └── fallback.webp    # Broken Image Fallback
 └── data/
     ├── countries.json       # Country-to-JSON Filename Manifest
     └── nations/             # Country-Specific Artist Archives

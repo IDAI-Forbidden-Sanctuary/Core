@@ -479,7 +479,7 @@
   function buildContextMetaLine(artist, config, sortBy) {
     var avgScore = Number(artist.averageScore || 0).toFixed(2);
     var parts = [
-      '<span class="entry-score-highlight tabular-nums">' + escapeHtml(avgScore) + ' / 100 Out of 100</span>',
+      '<span class="entry-score-highlight tabular-nums">' + escapeHtml(avgScore) + ' Out of 100</span>',
       '<span>Age ' + escapeHtml(artist.age) + '</span>'
     ];
 

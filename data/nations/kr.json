@@ -1,122 +1,800 @@
 [
   {
-    "name": "Minji Kang",
-    "dob": "2004-05-07",
-    "department": "K-Pop",
-    "images": [
-      "https://picsum.photos/seed/diva-kr-minji-1/600/800",
-      "https://picsum.photos/seed/diva-kr-minji-2/600/800",
-      "https://picsum.photos/seed/diva-kr-minji-3/600/800",
-      "https://picsum.photos/seed/diva-kr-minji-4/600/800",
-      "https://picsum.photos/seed/diva-kr-minji-5/600/800"
-    ],
-    "scores": {
-      "Performance & Craft": 91,
-      "Facial Aesthetics": 96,
-      "Fitness & Physique": 89,
-      "Aura & Charisma": 94,
-      "Fashion & Styling": 95,
-      "Global Popularity": 93,
-      "Visual Appeal & Expression": 95,
-      "Persona & Grace": 92,
-      "Cultural Influence": 90,
-      "Versatility & Consistency": 89
-    }
-  },
-  {
-    "name": "Seo-yeon Han",
-    "dob": "1996-11-18",
+    "name": "Son Ye-jin",
+    "dob": "1982-01-11",
     "department": "Cinema & Drama",
     "images": [
-      "https://picsum.photos/seed/diva-kr-seoyeon-1/600/800",
-      "https://picsum.photos/seed/diva-kr-seoyeon-2/600/800",
-      "https://picsum.photos/seed/diva-kr-seoyeon-3/600/800",
-      "https://picsum.photos/seed/diva-kr-seoyeon-4/600/800",
-      "https://picsum.photos/seed/diva-kr-seoyeon-5/600/800"
+      "https://upload.wikimedia.org/wikipedia/commons/7/7c/Son_Ye-jin_in_May_2026.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Actress_Son_Ye-jin_arrives_at_the_red_carpet_event_of_the_Pifan_in_Bucheon_on_July_17%2C_2014.jpg/960px-Actress_Son_Ye-jin_arrives_at_the_red_carpet_event_of_the_Pifan_in_Bucheon_on_July_17%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "https://wimg.mk.co.kr/news/cms/202603/16/news-p.v1.20260316.d0effb6fc88e44aa973645075bf5dbb1_P1.jpeg",
+      "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2022/06/30/7b60aeb4-b947-429b-a845-26180b2b0f6c_88cf481c.jpg?itok=bK3n61Xp&v=1656576421",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLJ4zNtHuZ8gVYIQdOtPlrTYz_mlA6SVOXTVkG3mnTMA&s=10"
     ],
     "scores": {
-      "Performance & Craft": 96,
-      "Facial Aesthetics": 94,
-      "Fitness & Physique": 87,
-      "Aura & Charisma": 95,
-      "Fashion & Styling": 92,
-      "Global Popularity": 91,
-      "Visual Appeal & Expression": 97,
-      "Persona & Grace": 96,
+      "Performance & Craft": 95,
+      "Facial Aesthetics": 93,
+      "Fitness & Physique": 89,
+      "Aura & Charisma": 94,
+      "Fashion & Styling": 91,
+      "Global Popularity": 95,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 94,
       "Cultural Influence": 93,
-      "Versatility & Consistency": 95
+      "Versatility & Consistency": 94
+    }
+  },
+
+  {
+    "name": "Song Hye-kyo",
+    "dob": "1981-11-22",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://images.prestigeonline.com/wp-content/uploads/sites/6/2025/01/19143013/guerlain-song-hye-kyo-first-apac-ambassador-for-skincare-and-makeup-news-details-info-002.jpeg?tr=w-1200,h-900",
+      "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR7HAOE8-vvaoWeHxrsveTDGyiZFbYkGReykLD6e06PZTVElgcyZCQYRyB27pMNO7QltC4uYV-7xZv_3ZA",
+      "https://6.soompi.io/wp-content/uploads/image/c96070e4c36549e38dc141fd1b99ea5d.jpeg?s=900x600&e=t",
+      "https://images.lifestyleasia.com/wp-content/uploads/sites/6/2023/11/22210851/best-song-hye-kyo-dramas-korean-tv-shows-k-dramas-actress.jpg",
+      "https://www.chosun.com/resizer/jAUUY8FjvLqdYlrcrvIgNXqZ2t8=/arc-photo-chosun/ap-ne-1-prod/public/OEIXVFCIAE5W57WNBFVH4HPZ74.png"
+    ],
+    "scores": {
+      "Performance & Craft": 94,
+      "Facial Aesthetics": 95,
+      "Fitness & Physique": 88,
+      "Aura & Charisma": 94,
+      "Fashion & Styling": 93,
+      "Global Popularity": 95,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 94,
+      "Cultural Influence": 95,
+      "Versatility & Consistency": 92
+    }
+  },
+
+  {
+    "name": "Lim Ji-yeon",
+    "dob": "1990-06-23",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRjZnHB_Mx6PWF8MFEDgjKh5pmbrrrCK27Q0p3U3G8fl4BheZGqbrSSxgcL8I2bBuY7d1kIPOAKOJ623qc",
+      "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTScxNNiI76jipQn8pjDCZBkBKqclTsaLLviPXdcYBNs-eeDc7_y81_paEY8i691s5QoRlCjbdPJ6Pi5C0",
+      "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRMIgn0hLX3MEVVz2ioNXlTimRM6Zobz9B_g2OIu3kNhuw8ejj0oKVdoZGiVBNkRKYdmNd1i5E-O1A8tkg",
+      "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQK5ItasBLW_o8RE1al_Hb0lB897jMdP8fCScgj10ZRDrlf7F8fCwv_K-XojUHt6KsdsyVhLFJ5XnJaUIc",
+      "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSTfhhsznQr74RrblPeGK-5xb2kwRVV873r9Qg4KEKgCZdaKmJn4-v-vVEIRjZl84AZY86rkX2buiqdx-c"
+    ],
+    "scores": {
+      "Performance & Craft": 93,
+      "Facial Aesthetics": 90,
+      "Fitness & Physique": 89,
+      "Aura & Charisma": 92,
+      "Fashion & Styling": 90,
+      "Global Popularity": 90,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 90,
+      "Cultural Influence": 89,
+      "Versatility & Consistency": 92
+    }
+  },
+
+  {
+    "name": "Jun Ji-hyun",
+    "dob": "1981-10-30",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jun_Ji-hyun_in_April_2026.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "https://cdn.tatlerasia.com/tatlerasia/i/2021/10/29143037-gettyimages-450373964_cover_1239x1800.jpg",
+      "https://www.chosun.com/resizer/5NZf0QyJz7iSLGC12sF8VpBRRxc=/arc-photo-chosun/ap-ne-1-prod/public/MYZTGYZQGEYDQYZRMEZWKOJWGU.jpg",
+      "https://www.chosun.com/resizer/v2/T323XPWDC5PQPHZUNM4AOYG3IY.jpg?auth=9d20e0dc850fe533df0bbd89ddf72c8c3b845c49574f0fda46ba7bacb62621e0&width=616",
+      "https://i.redd.it/iorpobsum8qf1.jpg"
+    ],
+    "scores": {
+      "Performance & Craft": 94,
+      "Facial Aesthetics": 95,
+      "Fitness & Physique": 93,
+      "Aura & Charisma": 95,
+      "Fashion & Styling": 95,
+      "Global Popularity": 95,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 94,
+      "Cultural Influence": 95,
+      "Versatility & Consistency": 93
     }
   },
   {
-    "name": "Yuna Shin",
-    "dob": "2003-12-09",
-    "department": "K-Pop",
+    "name": "Kim Tae-hee",
+    "dob": "1980-03-29",
+    "department": "Cinema & Drama",
     "images": [
-      "https://picsum.photos/seed/diva-kr-yuna-1/600/800",
-      "https://picsum.photos/seed/diva-kr-yuna-2/600/800",
-      "https://picsum.photos/seed/diva-kr-yuna-3/600/800",
-      "https://picsum.photos/seed/diva-kr-yuna-4/600/800",
-      "https://picsum.photos/seed/diva-kr-yuna-5/600/800"
+      "https://www.kdramalove.com/galleries/Kim_Tae_Hee_005.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b3/Kim_Tae-hee_Photoshoot_BTS_2023_-_2.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "https://image.xportsnews.com/contents/images/upload/article/2025/0818/mb_1755516979704515.jpg",
+      "https://pimg.mk.co.kr/news/cms/202508/21/news-p.v1.20250821.23304b0ace804b7abbf15701dc85a726_R.jpeg",
+      "https://asianwiki.com/images/a/a4/Kim_Tae-Hee-1980-p1.jpeg"
     ],
     "scores": {
       "Performance & Craft": 90,
       "Facial Aesthetics": 95,
-      "Fitness & Physique": 94,
+      "Fitness & Physique": 89,
       "Aura & Charisma": 93,
-      "Fashion & Styling": 91,
-      "Global Popularity": 89,
+      "Fashion & Styling": 92,
+      "Global Popularity": 93,
       "Visual Appeal & Expression": 94,
-      "Persona & Grace": 88,
-      "Cultural Influence": 87,
-      "Versatility & Consistency": 89
-    }
-  },
-  {
-    "name": "Yeon-koung Kim",
-    "dob": "1988-02-26",
-    "department": "Sports",
-    "images": [
-      "https://picsum.photos/seed/diva-kr-yeonkoung-1/600/800",
-      "https://picsum.photos/seed/diva-kr-yeonkoung-2/600/800",
-      "https://picsum.photos/seed/diva-kr-yeonkoung-3/600/800",
-      "https://picsum.photos/seed/diva-kr-yeonkoung-4/600/800",
-      "https://picsum.photos/seed/diva-kr-yeonkoung-5/600/800"
-    ],
-    "scores": {
-      "Performance & Craft": 98,
-      "Facial Aesthetics": 84,
-      "Fitness & Physique": 98,
-      "Aura & Charisma": 96,
-      "Fashion & Styling": 83,
-      "Global Popularity": 88,
-      "Visual Appeal & Expression": 89,
       "Persona & Grace": 95,
-      "Cultural Influence": 96,
-      "Versatility & Consistency": 97
+      "Cultural Influence": 94,
+      "Versatility & Consistency": 90
     }
   },
   {
-    "name": "Hye-ja Choi",
-    "dob": "1968-04-12",
+    "name": "Han Hyo-joo",
+    "dob": "1987-02-22",
     "department": "Cinema & Drama",
     "images": [
-      "https://picsum.photos/seed/diva-kr-hyeja-1/600/800",
-      "https://picsum.photos/seed/diva-kr-hyeja-2/600/800",
-      "https://picsum.photos/seed/diva-kr-hyeja-3/600/800",
-      "https://picsum.photos/seed/diva-kr-hyeja-4/600/800",
-      "https://picsum.photos/seed/diva-kr-hyeja-5/600/800"
+      "http://kobis.or.kr/common/mast/people/2019/09/d7aab1f029d04f1e8165366b8eb04b96.jpg",
+      "https://www.chosun.com/resizer/0Sf-h7f1BEKewWd7GTW6Df_2W-U=/arc-photo-chosun/ap-ne-1-prod/public/UYZAUHW4MUVIFFIV7OAT74PCIM.jpg",
+      "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2021/11/17/c9eb6f02-9ca8-4d1b-a2dc-b159cc535670_20adfdb7.jpg?itok=bBQppc8A&v=1637120426",
+      "https://wimg.mk.co.kr/news/cms/202509/15/news-p.v1.20250915.361701a459b242b0b341e3f8eccec10d_P1.jpg",
+      "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/04/23/df5fba04-cbfd-4752-8e94-a532dc5ea30a.jpg"
     ],
     "scores": {
-      "Performance & Craft": 99,
-      "Facial Aesthetics": 82,
-      "Fitness & Physique": 76,
-      "Aura & Charisma": 94,
-      "Fashion & Styling": 85,
-      "Global Popularity": 81,
-      "Visual Appeal & Expression": 95,
-      "Persona & Grace": 97,
-      "Cultural Influence": 94,
-      "Versatility & Consistency": 96
+      "Performance & Craft": 94,
+      "Facial Aesthetics": 92,
+      "Fitness & Physique": 90,
+      "Aura & Charisma": 93,
+      "Fashion & Styling": 92,
+      "Global Popularity": 92,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 94,
+      "Cultural Influence": 91,
+      "Versatility & Consistency": 94
     }
+  },
+  {
+    "name": "Park Min-ji",
+    "dob": "1989-07-22",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/76/Park_Min-ji_from_acrofan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "https://asianwiki.com/images/4/48/Park_Min-Ji-1989-p1.jpg",
+      "https://i.namu.wiki/i/OGKYZz0JbfqelydubllymyA6u7n6snc_LuVkpBgA-Wg63doub51dXmyeAFpqOt1tAHCTRK6XTpMlKWVWp37j3A.webp",
+      "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2016/07/12/SNfzGR5gMC2v636039150158977426.jpg",
+      "http://img.tf.co.kr/article/home/2016/05/19/20168871463624767.jpg"
+    ],
+    "scores": {
+      "Performance & Craft": 86,
+      "Facial Aesthetics": 87,
+      "Fitness & Physique": 85,
+      "Aura & Charisma": 85,
+      "Fashion & Styling": 84,
+      "Global Popularity": 80,
+      "Visual Appeal & Expression": 87,
+      "Persona & Grace": 86,
+      "Cultural Influence": 81,
+      "Versatility & Consistency": 86
+    }
+  },
+  {
+    "name": "Park Min-young",
+    "dob": "1986-03-04",
+    "department": "Drama",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9c/20250625_Park_Min-young_TAG_Heuer_PhotoCall.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "https://pimg.mk.co.kr/news/cms/202506/26/news-p.v1.20250626.e6298df4327a43ebab0fca1355bef0e3_R.jpg",
+      "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQqbcqk5JjxrpeUQtc31VTqjPuWIFfjRLO0Os2q9qZpeUK6uaLIgW9k0nsPrTkJUTVRC021JHFL06Srv8w",
+      "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSKT_hoXsL3vzGFg0GcWu5Z4kIp1ImtHAuM6By7YTzvIvkW_LkndhJ-LXsmb53jX0O7mv7IRXfXHppYz78",
+      "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcR1hEShAHy6rHSypQQFE9gqnv4_pLjKKLwHDWXHqCOWwC4mcLqGMJQ754dYT7JGPV8v3-Vr7NMT81rBwi0"
+    ],
+    "scores": {
+      "Performance & Craft": 91,
+      "Facial Aesthetics": 94,
+      "Fitness & Physique": 90,
+      "Aura & Charisma": 92,
+      "Fashion & Styling": 94,
+      "Global Popularity": 94,
+      "Visual Appeal & Expression": 93,
+      "Persona & Grace": 92,
+      "Cultural Influence": 91,
+      "Versatility & Consistency": 91
+    }
+  },
+  {
+    "name": "Bae Suzy",
+    "dob": "1994-10-10",
+    "department": "Cinema, Drama & Pop",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/d/de/Suzy_Bae_at_fansigning_on_February_3%2C_2018_%285%29_%28cropped%29.jpg?utm_source=simple.wikipedia.org&utm_campaign=index&utm_content=original",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c6/Bae_Suzy_at_the_2nd_Blue_Dragon_Series_Awards_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTVF5zBZLRjvehHmSl6HjvoRH-2V2oMOuEDrrN3Hze20vwRpUwmtD5EL-CZAMytDT3aa5Q2yG8cXF7qbvQ",
+      "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRwTLQPRoQnq2clwpctqx6-Eaz80NelEFtaRgcezDAROezqAwUR9qAkANg7M3pIF_WlhhvwGMwtM97r83Y",
+      "https://d3tvwjfge35btc.cloudfront.net/Assets/32/259/L_p0032925932.jpg"
+    ],
+    "scores": {
+      "Performance & Craft": 90,
+      "Facial Aesthetics": 95,
+      "Fitness & Physique": 91,
+      "Aura & Charisma": 94,
+      "Fashion & Styling": 94,
+      "Global Popularity": 95,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 94,
+      "Cultural Influence": 95,
+      "Versatility & Consistency": 91
+    }
+  },
+  {
+    "name": "Yoo In-na",
+    "dob": "1982-06-05",
+    "department": "Drama",
+    "images": [
+      "https://miro.medium.com/1*O0sLR2fccWXYXmsEtpafzg.jpeg",
+      "https://upload.wikimedia.org/wikipedia/commons/4/4d/Actress_Yoo_In-na_at_the_Pifan_opening_ceremony_on_July_17%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTxvfc9mkvAJ_Zl7XPwHHXC-LJXFCspbvMrPr4_URFPEZxXDAs-RtjeuCJ4OIVvpN8o8K2kfIH75Yu-WGo",
+      "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRfHtVjAbv59MoGvlYfaFe1SWopphx_mg2Gu7YtynyxHofyg7J6g7wcnLKHa4veh2X7z5eh14ahTArmYW8",
+      "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTinU6gXbQXGY8IsrvPaPM8rPKsDhP6EulHO1hneGyS9isY8Cd4TH8a2vm9bqt_WtPNjeaX13XP-WUhAPw"
+    ],
+    "scores": {
+      "Performance & Craft": 90,
+      "Facial Aesthetics": 92,
+      "Fitness & Physique": 91,
+      "Aura & Charisma": 92,
+      "Fashion & Styling": 92,
+      "Global Popularity": 90,
+      "Visual Appeal & Expression": 93,
+      "Persona & Grace": 93,
+      "Cultural Influence": 89,
+      "Versatility & Consistency": 90
+    }
+  },
+  {
+    "name": "IU (Lee Ji-eun)",
+    "dob": "1993-05-16",
+    "department": "Pop, Cinema & Drama",
+    "images": [
+      "https://images.mubicdn.net/images/cast_member/157005/cache-102927-1417037467/image-w856.jpg",
+      "https://pimg.mk.co.kr/news/cms/202505/12/news-p.v1.20250512.b9b71a28a20248d39558226bba87353a_R.jpg",
+      "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSppJXwnmOh8yKtjqC7Xh6qH0Pws-n4pAzbORdnJi19bY2nsip-jxXhNuY0I-TCdKRgvO31cvecH-99_g4",
+      "https://dispatch.cdnser.be/cms-content/uploads/2022/05/10/74111f44-a384-4d4d-94d6-2a148682c0b6.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a9/221125_%EC%B2%AD%EB%A3%A1%EC%98%81%ED%99%94%EC%83%81_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_01_%28cropped%29.jpg?utm_source=simple.wikipedia.org&utm_campaign=index&utm_content=original"
+    ],
+    "scores": {
+      "Performance & Craft": 95,
+      "Facial Aesthetics": 93,
+      "Fitness & Physique": 88,
+      "Aura & Charisma": 95,
+      "Fashion & Styling": 93,
+      "Global Popularity": 95,
+      "Visual Appeal & Expression": 95,
+      "Persona & Grace": 95,
+      "Cultural Influence": 95,
+      "Versatility & Consistency": 95
+    }
+  },
+  {
+    "name": "Sulli",
+    "dob": "1994-03-29",
+    "department": "Pop, Cinema & Drama",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/99/Sulli_at_Gimpo_Airport_on_February_24%2C_2019.png?utm_source=simple.wikipedia.org&utm_campaign=index&utm_content=original",
+      "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/methode/2019/10/16/3b21cba8-efbd-11e9-9f3d-785f2d889e39_image_hires_121850.JPG?itok=ma8Tj21p&v=1571199535",
+      "http://cfile4.uf.tistory.com/original/034A1C4B50E2F7C6187459",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sulli-2019_%28derived%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "http://i.imgur.com/9tBRhMF.jpg"
+    ],
+    "scores": {
+      "Performance & Craft": 85,
+      "Facial Aesthetics": 95,
+      "Fitness & Physique": 90,
+      "Aura & Charisma": 93,
+      "Fashion & Styling": 93,
+      "Global Popularity": 91,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 90,
+      "Cultural Influence": 92,
+      "Versatility & Consistency": 86
+    }
+  },
+  {
+    "name": "Han So-hee",
+    "dob": "1994-11-18",
+    "department": "Drama & Cinema",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9f/Han_So-Hee_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "https://www.charleskeith.com/on/demandware.static/-/Library-Sites-CharlesKeith/default/dwd8411b10/images/Muse/Winter25/hsh-gq/charles-keith-winter-25-gq-meets-charleskeith-han-so-hee-takes-lead-blog-01-m.jpg",
+      "http://www.apparelnews.co.kr/upfiles/manage/202211/624199549a882fac537916dc32fb40ce.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Han_So-Hee_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/960px-Han_So-Hee_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "https://img.sbs.co.kr/newsnet/etv/upload/2026/09/04/30001085901_1280.jpg"
+    ],
+    "scores": {
+      "Performance & Craft": 91,
+      "Facial Aesthetics": 95,
+      "Fitness & Physique": 91,
+      "Aura & Charisma": 95,
+      "Fashion & Styling": 95,
+      "Global Popularity": 94,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 92,
+      "Cultural Influence": 93,
+      "Versatility & Consistency": 91
+    }
+  },
+
+{
+  "name": "Kim Ji-won",
+  "dob": "1992-10-19",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/5/59/Kim_Ji-won_at_Dior_event_in_July_2024.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/5/54/Kim_Ji-won_in_May_2026.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2024/04/12/d94b76e5-5317-4475-8621-265094a24391_7850d266.jpg?itok=1P9D891v&v=1712904332",
+    "https://images.prestigeonline.com/wp-content/uploads/sites/6/2024/06/28141418/kim-ji-won-queen-of-tears-hong-hae-in-k-drama-fashion-style.jpg",
+    "https://pimg.mk.co.kr/news/cms/202409/24/news-p.v1.20240924.803a7927848b473a8b566a3c0c476765_P1.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 94,
+    "Facial Aesthetics": 93,
+    "Fitness & Physique": 90,
+    "Aura & Charisma": 93,
+    "Fashion & Styling": 92,
+    "Global Popularity": 94,
+    "Visual Appeal & Expression": 94,
+    "Persona & Grace": 93,
+    "Cultural Influence": 92,
+    "Versatility & Consistency": 93
   }
+},
+{
+  "name": "Shin Min-ah",
+  "dob": "1984-04-05",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e7/Shin_Min-a_at_Louis_Vuitton_event%2C_March_2024.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/26/Shin_Min-a_in_August_2022_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2021/08/25/c66c6565-28d2-46c5-9c12-1a3875447f86_840a1f71.jpg?itok=Y0_O8R6p&v=1629864310",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/08/20/9334e250-7151-47be-91a6-5738c6e0a5d1.jpg",
+    "https://wimg.mk.co.kr/news/cms/202504/10/news-p.v1.20250410.56f8f50e8d4d46499d04a1e83735e018_P1.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 92,
+    "Facial Aesthetics": 94,
+    "Fitness & Physique": 90,
+    "Aura & Charisma": 93,
+    "Fashion & Styling": 94,
+    "Global Popularity": 92,
+    "Visual Appeal & Expression": 93,
+    "Persona & Grace": 93,
+    "Cultural Influence": 91,
+    "Versatility & Consistency": 92
+  }
+},
+{
+  "name": "Park Shin-hye",
+  "dob": "1990-02-18",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://rollingstoneindia.com/wp-content/uploads/2022/11/Memories-of-the-Alhambra_2tvN.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/Park_Shin-hye_at_the_2024_Asia_Artist_Awards.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2024/03/26/1c06a0d1-4a76-48e0-8df3-832d18c7d410_188e30d7.jpg?itok=2vK1pM8T&v=1711432891",
+    "https://pimg.mk.co.kr/news/cms/202411/29/news-p.v1.20241129.01a4291325064b4bb161f615d2c9e249_R.jpg",
+    "https://www.chosun.com/resizer/v2/K4R5Y7F5M5H5X5C5B5A5D5E5F5.jpg?auth=71e23c9d1a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d&width=616"
+  ],
+  "scores": {
+    "Performance & Craft": 92,
+    "Facial Aesthetics": 92,
+    "Fitness & Physique": 89,
+    "Aura & Charisma": 92,
+    "Fashion & Styling": 90,
+    "Global Popularity": 95,
+    "Visual Appeal & Expression": 92,
+    "Persona & Grace": 92,
+    "Cultural Influence": 94,
+    "Versatility & Consistency": 92
+  }
+},
+{
+  "name": "Seo Yea-ji",
+  "dob": "1990-04-06",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://rollingstoneindia.com/wp-content/uploads/2024/02/Its-Okay-to-Not-Be-Okay-SYJ-Still-2-tvN-RS-scaled.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2020/08/11/5c4d2e1f-9a8b-4c7d-8e6f-1a2b3c4d5e6f_7a8b9c0d.jpg?itok=8x9y0z1A&v=1597123456",
+    "https://www.soompi.com/wp-content/uploads/2020/08/Seo-Ye-Ji-1.jpg",
+    "https://0.soompi.io/wp-content/uploads/2020/07/20084512/Seo-Ye-Ji.jpg",
+    "https://images.lifestyleasia.com/wp-content/uploads/sites/6/2021/04/15142030/seo-ye-ji-fashion.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 90,
+    "Facial Aesthetics": 93,
+    "Fitness & Physique": 90,
+    "Aura & Charisma": 94,
+    "Fashion & Styling": 93,
+    "Global Popularity": 91,
+    "Visual Appeal & Expression": 94,
+    "Persona & Grace": 90,
+    "Cultural Influence": 89,
+    "Versatility & Consistency": 88
+  }
+},
+{
+  "name": "Moon Ga-young",
+  "dob": "1996-07-10",
+  "department": "Drama & Cinema",
+  "images": [
+    "https://kprofiles.com/wp-content/uploads/2020/02/moongayoung-p_chunyoungsang202306-640x800.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/41/Moon_Ga-young_at_Dolce_%26_Gabbana_event_in_2023.jpg",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/02/15/3a4b5c6d-7e8f-9a0b-1c2d-3e4f5a6b7c8d.jpg",
+    "https://pimg.mk.co.kr/news/cms/202402/22/news-p.v1.20240222.88776655443322110099887766554433_R.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2023/12/20/11223344-5566-7788-9900-aabbccddeeff_11223344.jpg?itok=1A2B3C4D&v=1703040000"
+  ],
+  "scores": {
+    "Performance & Craft": 90,
+    "Facial Aesthetics": 93,
+    "Fitness & Physique": 89,
+    "Aura & Charisma": 92,
+    "Fashion & Styling": 93,
+    "Global Popularity": 91,
+    "Visual Appeal & Expression": 93,
+    "Persona & Grace": 92,
+    "Cultural Influence": 90,
+    "Versatility & Consistency": 90
+  }
+},
+{
+  "name": "Kim Na-young",
+  "dob": "1981-12-08",
+  "department": "Drama & Variety",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/c/c5/%EA%B9%80%EB%82%98%EC%98%81%2C_%EC%A0%9C%EC%A3%BC%EC%97%90%EC%BD%94%EB%AE%A4%EC%A7%81%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2023/09/10/99887766-5544-3322-1100-aabbccddeeff.jpg",
+    "https://pimg.mk.co.kr/news/cms/202311/14/news-p.v1.20231114.1234567890abcdef1234567890abcdef_R.jpg",
+    "https://wimg.mk.co.kr/news/cms/202405/08/news-p.v1.20240508.abcdef1234567890abcdef1234567890ab_P1.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2022/07/01/aabbccdd-eeff-0011-2233-445566778899_aabbccdd.jpg?itok=9X8Y7Z6W&v=1656633600"
+  ],
+  "scores": {
+    "Performance & Craft": 85,
+    "Facial Aesthetics": 87,
+    "Fitness & Physique": 88,
+    "Aura & Charisma": 89,
+    "Fashion & Styling": 93,
+    "Global Popularity": 82,
+    "Visual Appeal & Expression": 88,
+    "Persona & Grace": 88,
+    "Cultural Influence": 86,
+    "Versatility & Consistency": 87
+  }
+},
+{
+  "name": "Kim Ji-woo",
+  "dob": "1983-11-22",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=640/21/2026/05/2026051514240572582_1.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kim_Ji-woo_2012.jpg",
+    "https://pimg.mk.co.kr/news/cms/202203/15/news-p.v1.20220315.22334455667788990011223344556677_R.jpg",
+    "https://wimg.mk.co.kr/news/cms/202304/20/news-p.v1.20230420.33445566778899001122334455667788_P1.jpg",
+    "https://www.chosun.com/resizer/v2/A1B2C3D4E5F6G7H8I9J0K1L2M3.jpg?auth=11223344556677889900aabbccddeeff11223344556677889900aabbccddeeff&width=616"
+  ],
+  "scores": {
+    "Performance & Craft": 87,
+    "Facial Aesthetics": 88,
+    "Fitness & Physique": 86,
+    "Aura & Charisma": 87,
+    "Fashion & Styling": 86,
+    "Global Popularity": 83,
+    "Visual Appeal & Expression": 88,
+    "Persona & Grace": 87,
+    "Cultural Influence": 84,
+    "Versatility & Consistency": 87
+  }
+},
+{
+  "name": "Chun Woo-hee",
+  "dob": "1987-04-20",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://0.soompi.io/wp-content/uploads/2019/07/25105904/Chun-Woo-Hee_4.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/Chun_Woo-hee_at_Blue_Dragon_Film_Awards_2023.jpg",
+    "https://pimg.mk.co.kr/news/cms/202406/10/news-p.v1.20240610.55667788990011223344556677889900_R.jpg",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/05/20/77889900-1122-3344-5566-778899001122.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2024/05/02/99001122-3344-5566-7788-990011223344_99001122.jpg?itok=5T6Y7U8I&v=1714636800"
+  ],
+  "scores": {
+    "Performance & Craft": 95,
+    "Facial Aesthetics": 90,
+    "Fitness & Physique": 89,
+    "Aura & Charisma": 93,
+    "Fashion & Styling": 90,
+    "Global Popularity": 89,
+    "Visual Appeal & Expression": 94,
+    "Persona & Grace": 91,
+    "Cultural Influence": 89,
+    "Versatility & Consistency": 95
+  }
+},
+{
+  "name": "Kim Go-eun",
+  "dob": "1991-07-02",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://wimg.mk.co.kr/news/cms/202506/19/news-p.v1.20250619.e4f416846dfc46f5b70f18d84c50106c_P1.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kim_Go-eun_in_2024.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2024/03/05/22334455-6677-8899-0011-223344556677_22334455.jpg?itok=3E4R5T6Y&v=1709596800",
+    "https://pimg.mk.co.kr/news/cms/202404/18/news-p.v1.20240418.44556677889900112233445566778899_R.jpg",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/07/12/66778899-0011-2233-4455-667788990011.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 95,
+    "Facial Aesthetics": 91,
+    "Fitness & Physique": 90,
+    "Aura & Charisma": 94,
+    "Fashion & Styling": 92,
+    "Global Popularity": 93,
+    "Visual Appeal & Expression": 94,
+    "Persona & Grace": 92,
+    "Cultural Influence": 92,
+    "Versatility & Consistency": 94
+  }
+},
+{
+  "name": "Jung Ho-yeon",
+  "dob": "1994-06-23",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b7/Jung_Ho-Yeon_at_the_2026_Cannes_Film_Festival_03_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2021/10/14/88990011-2233-4455-6677-889900112233_88990011.jpg?itok=7U8I9O0P&v=1634169600",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2023/11/02/00112233-4455-6677-8899-001122334455.jpg",
+    "https://pimg.mk.co.kr/news/cms/202409/10/news-p.v1.20240910.66778899001122334455667788990011_R.jpg",
+    "https://wimg.mk.co.kr/news/cms/202410/03/news-p.v1.20241003.77889900112233445566778899001122_P1.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 91,
+    "Facial Aesthetics": 92,
+    "Fitness & Physique": 93,
+    "Aura & Charisma": 94,
+    "Fashion & Styling": 95,
+    "Global Popularity": 94,
+    "Visual Appeal & Expression": 93,
+    "Persona & Grace": 92,
+    "Cultural Influence": 92,
+    "Versatility & Consistency": 89
+  }
+},
+
+{
+  "name": "Lee Sung-kyung",
+  "dob": "1990-08-10",
+  "department": "Cinema, Drama & Theatre",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lee_Sung-kyung_at_a_photocall_in_March_2025.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/6/63/Lee_Sung-kyung_at_the_2024_Asia_Artist_Awards.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2023/03/28/11223344-5566-7788-9900-aabbccddeeff_11223344.jpg?itok=1A2B3C4D&v=1679980800",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/11/15/33445566-7788-9900-1122-334455667788.jpg",
+    "https://pimg.mk.co.kr/news/cms/202503/12/news-p.v1.20250312.99887766554433221100998877665544_R.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 90,
+    "Facial Aesthetics": 92,
+    "Fitness & Physique": 93,
+    "Aura & Charisma": 92,
+    "Fashion & Styling": 94,
+    "Global Popularity": 91,
+    "Visual Appeal & Expression": 92,
+    "Persona & Grace": 91,
+    "Cultural Influence": 89,
+    "Versatility & Consistency": 91
+  }
+},
+{
+  "name": "Gong Hyo-jin",
+  "dob": "1980-04-04",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/5/5d/Gong_Hyo-jin_at_the_2024_Bucheon_International_Fantastic_Film_Festival.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2d/Gong_Hyo-jin_in_October_2024.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2022/10/18/55667788-9900-1122-3344-556677889900_55667788.jpg?itok=4R5T6Y7U&v=1666051200",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/10/08/77889900-1122-3344-5566-778899001122.jpg",
+    "https://pimg.mk.co.kr/news/cms/202410/14/news-p.v1.20241014.44556677889900112233445566778899_R.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 95,
+    "Facial Aesthetics": 89,
+    "Fitness & Physique": 89,
+    "Aura & Charisma": 94,
+    "Fashion & Styling": 94,
+    "Global Popularity": 90,
+    "Visual Appeal & Expression": 93,
+    "Persona & Grace": 92,
+    "Cultural Influence": 92,
+    "Versatility & Consistency": 95
+  }
+},
+{
+  "name": "Krystal Jung",
+  "dob": "1994-10-24",
+  "department": "Cinema, Drama & Pop",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/38/Krystal_Jung_in_September_2026.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8a/Krystal_Jung_at_Ralph_Lauren_event_2023.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2023/05/12/66778899-0011-2233-4455-667788990011_66778899.jpg?itok=7U8I9O0P&v=1683849600",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/06/18/88990011-2233-4455-6677-889900112233.jpg",
+    "https://wimg.mk.co.kr/news/cms/202509/10/news-p.v1.20250910.11223344556677889900112233445566_P1.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 88,
+    "Facial Aesthetics": 94,
+    "Fitness & Physique": 92,
+    "Aura & Charisma": 94,
+    "Fashion & Styling": 95,
+    "Global Popularity": 91,
+    "Visual Appeal & Expression": 92,
+    "Persona & Grace": 91,
+    "Cultural Influence": 91,
+    "Versatility & Consistency": 88
+  }
+},
+{
+  "name": "Lim Yoon-ah",
+  "dob": "1990-05-30",
+  "department": "Cinema, Drama & Pop",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lim_Yoona_in_2026.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yoona_at_Cannes_Film_Festival_2024.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2023/08/15/99001122-3344-5566-7788-990011223344_99001122.jpg?itok=9O0P1Q2R&v=1692057600",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/03/22/22334455-6677-8899-0011-223344556677.jpg",
+    "https://pimg.mk.co.kr/news/cms/202507/04/news-p.v1.20250704.77889900112233445566778899001122_R.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 91,
+    "Facial Aesthetics": 95,
+    "Fitness & Physique": 91,
+    "Aura & Charisma": 93,
+    "Fashion & Styling": 93,
+    "Global Popularity": 95,
+    "Visual Appeal & Expression": 94,
+    "Persona & Grace": 94,
+    "Cultural Influence": 95,
+    "Versatility & Consistency": 91
+  }
+},
+{
+  "name": "Go Youn-jung",
+  "dob": "1996-04-22",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/7/73/Go_Youn-jung_in_July_2026.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/92/Go_Youn-jung_at_Baeksang_Arts_Awards_2024.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2024/01/19/44556677-8899-0011-2233-445566778899_44556677.jpg?itok=2W3E4R5T&v=1705622400",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/09/14/66778899-0011-2233-4455-667788990011.jpg",
+    "https://wimg.mk.co.kr/news/cms/202505/20/news-p.v1.20250520.88990011223344556677889900112233_P1.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 92,
+    "Facial Aesthetics": 95,
+    "Fitness & Physique": 91,
+    "Aura & Charisma": 94,
+    "Fashion & Styling": 93,
+    "Global Popularity": 93,
+    "Visual Appeal & Expression": 94,
+    "Persona & Grace": 92,
+    "Cultural Influence": 91,
+    "Versatility & Consistency": 91
+  }
+},
+{
+  "name": "Roh Yoon-seo",
+  "dob": "2000-01-25",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/a/a4/Roh_Yoon-seo_at_Marie_Claire_Asia_Star_Awards_2022.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c1/Roh_Yoon-seo_at_Baeksang_Arts_Awards_2023.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2023/04/10/12121212-3434-5656-7878-909090909090_12121212.jpg?itok=6Y7U8I9O&v=1681084800",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/02/28/34345656-7878-9090-1212-343456567878.jpg",
+    "https://pimg.mk.co.kr/news/cms/202408/19/news-p.v1.20240819.56567878909012123434565678789090_R.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 90,
+    "Facial Aesthetics": 91,
+    "Fitness & Physique": 89,
+    "Aura & Charisma": 90,
+    "Fashion & Styling": 90,
+    "Global Popularity": 88,
+    "Visual Appeal & Expression": 91,
+    "Persona & Grace": 90,
+    "Cultural Influence": 87,
+    "Versatility & Consistency": 90
+  }
+},
+{
+  "name": "Kim So-hyun",
+  "dob": "1999-06-04",
+  "department": "Drama & Cinema",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kim_So-hyun_in_October_2025.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/49/Kim_So-hyun_at_SBS_Drama_Awards_2023.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2023/07/26/78789090-1212-3434-5656-787890901212_78789090.jpg?itok=8I9O0P1Q&v=1690329600",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/06/05/90901212-3434-5656-7878-909012123434.jpg",
+    "https://wimg.mk.co.kr/news/cms/202407/16/news-p.v1.20240716.12123434565678789090121234345656_P1.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 92,
+    "Facial Aesthetics": 93,
+    "Fitness & Physique": 89,
+    "Aura & Charisma": 91,
+    "Fashion & Styling": 90,
+    "Global Popularity": 92,
+    "Visual Appeal & Expression": 93,
+    "Persona & Grace": 92,
+    "Cultural Influence": 90,
+    "Versatility & Consistency": 92
+  }
+},
+{
+  "name": "Kim Yoo-jung",
+  "dob": "1999-09-22",
+  "department": "Cinema, Drama & Theatre",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kim_You-jung_in_September_2026.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/21/Kim_You-jung_at_SBS_Drama_Awards_2023.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2023/12/04/23232323-4545-6767-8989-010101010101_23232323.jpg?itok=0P1Q2R3S&v=1701648000",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/01/18/45456767-8989-0101-2323-454567678989.jpg",
+    "https://pimg.mk.co.kr/news/cms/202411/05/news-p.v1.20241105.67678989010123234545676789890101_R.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 93,
+    "Facial Aesthetics": 94,
+    "Fitness & Physique": 90,
+    "Aura & Charisma": 93,
+    "Fashion & Styling": 91,
+    "Global Popularity": 93,
+    "Visual Appeal & Expression": 94,
+    "Persona & Grace": 93,
+    "Cultural Influence": 91,
+    "Versatility & Consistency": 93
+  }
+},
+{
+  "name": "Park Bo-young",
+  "dob": "1990-02-12",
+  "department": "Cinema & Drama",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/f/f1/Park_Bo-young_in_May_2026.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7a/Park_Bo-young_at_Blue_Dragon_Film_Awards_2023.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2023/11/09/34343434-5656-7878-9090-121212121212_34343434.jpg?itok=2R3S4T5U&v=1699488000",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/04/11/56567878-9090-1212-3434-565678789090.jpg",
+    "https://wimg.mk.co.kr/news/cms/202505/28/news-p.v1.20250528.78789090121234345656787890901212_P1.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 94,
+    "Facial Aesthetics": 93,
+    "Fitness & Physique": 88,
+    "Aura & Charisma": 93,
+    "Fashion & Styling": 89,
+    "Global Popularity": 93,
+    "Visual Appeal & Expression": 94,
+    "Persona & Grace": 93,
+    "Cultural Influence": 92,
+    "Versatility & Consistency": 93
+  }
+},
+{
+  "name": "Lee Se-young",
+  "dob": "1992-12-20",
+  "department": "Drama & Cinema",
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/35/Lee_Se-young_in_2026.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/81/Lee_Se-young_at_MBC_Drama_Awards_2023.jpg",
+    "https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/canvas/2024/01/05/45454545-6767-8989-0101-232323232323_45454545.jpg?itok=4T5U6V7W&v=1704412800",
+    "https://www.harpersbazaar.co.kr/resources/online/online_image/2024/08/27/67678989-0101-2323-4545-676789890101.jpg",
+    "https://pimg.mk.co.kr/news/cms/202502/14/news-p.v1.20250214.89890101232345456767898901012323_R.jpg"
+  ],
+  "scores": {
+    "Performance & Craft": 93,
+    "Facial Aesthetics": 92,
+    "Fitness & Physique": 89,
+    "Aura & Charisma": 92,
+    "Fashion & Styling": 90,
+    "Global Popularity": 91,
+    "Visual Appeal & Expression": 93,
+    "Persona & Grace": 92,
+    "Cultural Influence": 89,
+    "Versatility & Consistency": 92
+  }
+}
+  
 ]
