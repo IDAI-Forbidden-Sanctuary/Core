@@ -91,16 +91,16 @@
 
     var images = Array.isArray(artist.images) ? artist.images : [];
     var galleryImages = [
-      images[1] || images[0] || FALLBACK_MODAL_IMG,
-      images[2] || images[0] || FALLBACK_MODAL_IMG,
-      images[3] || images[0] || FALLBACK_MODAL_IMG
+      images[2] || images[1] || images[0] || FALLBACK_MODAL_IMG,
+      images[3] || images[1] || images[0] || FALLBACK_MODAL_IMG,
+      images[4] || images[1] || images[0] || FALLBACK_MODAL_IMG
     ];
 
     var galleryHtml = galleryImages
       .map(function (src, idx) {
         return (
           '<div class="diva-modal-gallery-item stagger-item" style="--stagger-idx:' + idx + '">' +
-            '<img src="' + escapeHtml(src) + '" alt="' + escapeHtml(artist.name) + ' editorial portrait ' + (idx + 2) + '" referrerpolicy="no-referrer" loading="lazy" data-skeleton-img="1" />' +
+            '<img src="' + escapeHtml(src) + '" alt="' + escapeHtml(artist.name) + ' editorial portrait ' + (idx + 3) + '" referrerpolicy="no-referrer" loading="lazy" data-skeleton-img="1" />' +
           '</div>'
         );
       })

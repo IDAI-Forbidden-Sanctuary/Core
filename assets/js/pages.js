@@ -525,7 +525,8 @@
                 ? ' is-rank-3'
                 : '';
 
-        var thumb = (artist.images && artist.images[0]) || FALLBACK_THUMB;
+        var thumbPrimary = (artist.images && artist.images[0]) || FALLBACK_THUMB;
+        var thumbSecondary = (artist.images && artist.images[1]) || thumbPrimary;
         var globalNote =
           rankNum !== artist.rank
             ? '<span class="entry-global-rank-note tabular-nums">Global #' + formatRankTwoDigits(artist.rank) + '</span>'
@@ -546,8 +547,13 @@
                 '<span aria-hidden="true">&rarr;</span>' +
               '</button>' +
             '</div>' +
-            '<div class="artist-thumb-frame entry-thumb-wrap">' +
-              '<img src="' + escapeHtml(thumb) + '" alt="' + escapeHtml(artist.name) + ' portrait" referrerpolicy="no-referrer" loading="lazy" data-skeleton-img="1" />' +
+            '<div class="entry-dual-thumbs">' +
+              '<div class="artist-thumb-frame entry-thumb-wrap">' +
+                '<img src="' + escapeHtml(thumbPrimary) + '" alt="' + escapeHtml(artist.name) + ' portrait 1" referrerpolicy="no-referrer" loading="lazy" data-skeleton-img="1" />' +
+              '</div>' +
+              '<div class="artist-thumb-frame entry-thumb-wrap">' +
+                '<img src="' + escapeHtml(thumbSecondary) + '" alt="' + escapeHtml(artist.name) + ' portrait 2" referrerpolicy="no-referrer" loading="lazy" data-skeleton-img="1" />' +
+              '</div>' +
             '</div>' +
           '</article>'
         );
