@@ -8,10 +8,10 @@
     'data:image/svg+xml;charset=UTF-8,' +
     encodeURIComponent(
       '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">' +
-        '<rect width="600" height="800" fill="#070b09"/>' +
-        '<circle cx="300" cy="320" r="80" fill="#27272a"/>' +
-        '<path d="M160 610c0-88 62-148 140-148s140 60 140 148" fill="#27272a"/>' +
-        '<text x="300" y="710" text-anchor="middle" fill="#7f8781" font-family="sans-serif" font-size="22" letter-spacing="4">DIVA INDEX</text>' +
+        '<rect width="600" height="800" fill="#0c091a"/>' +
+        '<circle cx="300" cy="320" r="80" fill="#2d1f54"/>' +
+        '<path d="M160 610c0-88 62-148 140-148s140 60 140 148" fill="#2d1f54"/>' +
+        '<text x="300" y="710" text-anchor="middle" fill="#988eb8" font-family="sans-serif" font-size="22" letter-spacing="4">DIVA INDEX</text>' +
       '</svg>'
     );
 
@@ -101,7 +101,7 @@
         var href = 'leaderboard.html?mode=country&country=' + encodeURIComponent(item.country);
         var countLabel = item.count === 1 ? '1 artist' : item.count + ' artists';
         return (
-          '<a href="' + escapeHtml(href) + '" class="selection-row-card">' +
+          '<a href="' + escapeHtml(href) + '" class="selection-row-card interactive-glow-card has-ripple stagger-item" style="--stagger-idx:' + Math.min(idx, 12) + '">' +
             '<div class="selection-row-left">' +
               '<span class="selection-row-index tabular-nums">' + formatRankTwoDigits(idx + 1) + '</span>' +
               '<div class="selection-row-copy">' +
@@ -143,7 +143,7 @@
         var href = 'leaderboard.html?mode=department&department=' + encodeURIComponent(item.department);
         var countLabel = item.count === 1 ? '1 artist' : item.count + ' artists';
         return (
-          '<a href="' + escapeHtml(href) + '" class="selection-row-card">' +
+          '<a href="' + escapeHtml(href) + '" class="selection-row-card interactive-glow-card has-ripple stagger-item" style="--stagger-idx:' + Math.min(idx, 12) + '">' +
             '<div class="selection-row-left">' +
               '<span class="selection-row-index tabular-nums">' + formatRankTwoDigits(idx + 1) + '</span>' +
               '<div class="selection-row-copy">' +
@@ -185,7 +185,7 @@
       .map(function (cat, idx) {
         var href = 'leaderboard.html?mode=category&category=' + encodeURIComponent(cat);
         return (
-          '<a href="' + escapeHtml(href) + '" class="selection-row-card">' +
+          '<a href="' + escapeHtml(href) + '" class="selection-row-card interactive-glow-card has-ripple stagger-item" style="--stagger-idx:' + Math.min(idx, 12) + '">' +
             '<div class="selection-row-left">' +
               '<span class="selection-row-index tabular-nums">' + formatRankTwoDigits(idx + 1) + '</span>' +
               '<div class="selection-row-copy">' +
@@ -230,7 +230,7 @@
           .map(function (item, idx) {
             var countLabel = item.count === 1 ? '1 artist' : item.count + ' artists';
             return (
-              '<button type="button" class="selection-row-card" data-custom-country="' + escapeHtml(item.country) + '">' +
+              '<button type="button" class="selection-row-card interactive-glow-card has-ripple stagger-item" style="--stagger-idx:' + Math.min(idx, 12) + '" data-custom-country="' + escapeHtml(item.country) + '">' +
                 '<div class="selection-row-left">' +
                   '<span class="selection-row-index tabular-nums">' + formatRankTwoDigits(idx + 1) + '</span>' +
                   '<div class="selection-row-copy">' +
@@ -277,7 +277,6 @@
         return;
       }
 
-      // Step 2: Calculate departments available inside selectedCountry
       var countryArtists = global.DivaEngine.getFilteredLeaderboard({
         mode: 'country',
         country: selectedCountry
@@ -308,7 +307,7 @@
                 encodeURIComponent(item.department);
               var countLabel = item.count === 1 ? '1 artist' : item.count + ' artists';
               return (
-                '<a href="' + escapeHtml(href) + '" class="selection-row-card">' +
+                '<a href="' + escapeHtml(href) + '" class="selection-row-card interactive-glow-card has-ripple stagger-item" style="--stagger-idx:' + Math.min(idx, 12) + '">' +
                   '<div class="selection-row-left">' +
                     '<span class="selection-row-index tabular-nums">' + formatRankTwoDigits(idx + 1) + '</span>' +
                     '<div class="selection-row-copy">' +
@@ -338,7 +337,7 @@
               '<h1 class="page-title">' + escapeHtml(selectedCountry) + '</h1>' +
               '<p class="page-subtitle">Select an active department in ' + escapeHtml(selectedCountry) + ' to view the Top 20 leaderboard.</p>' +
             '</div>' +
-            '<button type="button" id="customize-back-btn" class="back-action-btn">&larr; Choose Another Country</button>' +
+            '<button type="button" id="customize-back-btn" class="back-action-btn has-ripple magnetic-el">&larr; Choose Another Country</button>' +
           '</div>' +
           '<div class="selection-step-indicator">Step 2 of 2 &middot; Choose a Department in ' + escapeHtml(selectedCountry) + '</div>' +
           '<div class="selection-stack">' + deptRowsHtml + '</div>' +
@@ -533,7 +532,7 @@
             : '';
 
         return (
-          '<article class="entry-card' + rankClass + '">' +
+          '<article class="entry-card interactive-glow-card stagger-item' + rankClass + '" style="--stagger-idx:' + Math.min(idx, 10) + '">' +
             '<div class="entry-content-stack">' +
               '<div class="entry-rank-row">' +
                 '<span class="entry-rank-badge tabular-nums">' + formatRankTwoDigits(rankNum) + '</span>' +
@@ -542,7 +541,7 @@
               '<h2 class="entry-artist-name">' + escapeHtml(artist.name) + '</h2>' +
               '<div class="entry-meta-line">' + buildContextMetaLine(artist, config, sortBy) + '</div>' +
               (artist.badge ? '<div class="entry-achievement-line">' + escapeHtml(artist.badge) + '</div>' : '') +
-              '<button type="button" class="entry-details-btn" data-entry-idx="' + idx + '">' +
+              '<button type="button" class="entry-details-btn has-ripple magnetic-el" data-entry-idx="' + idx + '">' +
                 '<span>Details View</span>' +
                 '<span aria-hidden="true">&rarr;</span>' +
               '</button>' +
@@ -568,7 +567,7 @@
     var endItem = Math.min(totalItems, currentPage * pageSize);
 
     var buttonsHtml =
-      '<button type="button" class="page-btn" data-page-target="' + (currentPage - 1) + '"' +
+      '<button type="button" class="page-btn has-ripple" data-page-target="' + (currentPage - 1) + '"' +
       (currentPage <= 1 ? ' disabled' : '') + '>Prev</button>';
 
     var maxVisible = 5;
@@ -581,11 +580,11 @@
     for (var p = startPage; p <= endPage; p += 1) {
       var activeClass = p === currentPage ? ' is-active' : '';
       buttonsHtml +=
-        '<button type="button" class="page-btn tabular-nums' + activeClass + '" data-page-target="' + p + '">' + p + '</button>';
+        '<button type="button" class="page-btn has-ripple tabular-nums' + activeClass + '" data-page-target="' + p + '">' + p + '</button>';
     }
 
     buttonsHtml +=
-      '<button type="button" class="page-btn" data-page-target="' + (currentPage + 1) + '"' +
+      '<button type="button" class="page-btn has-ripple" data-page-target="' + (currentPage + 1) + '"' +
       (currentPage >= totalPages ? ' disabled' : '') + '>Next</button>';
 
     return (
@@ -658,22 +657,22 @@
               '<h1 class="page-title">' + escapeHtml(config.title) + '</h1>' +
               '<p class="page-subtitle">' + escapeHtml(config.subtitle) + '</p>' +
             '</div>' +
-            '<a href="' + escapeHtml(config.backHref) + '" class="back-action-btn">&larr; ' + escapeHtml(config.backLabel) + '</a>' +
+            '<a href="' + escapeHtml(config.backHref) + '" class="back-action-btn has-ripple magnetic-el">&larr; ' + escapeHtml(config.backLabel) + '</a>' +
           '</div>' +
           '<div id="lb-stats-bar" class="stats-summary-4col">' +
-            '<div class="summary-stat-box">' +
+            '<div class="summary-stat-box interactive-glow-card">' +
               '<span class="summary-stat-val tabular-nums" id="stat-total">' + escapeHtml(stats.total) + '</span>' +
               '<span class="summary-stat-label">Ranked Artists</span>' +
             '</div>' +
-            '<div class="summary-stat-box">' +
+            '<div class="summary-stat-box interactive-glow-card">' +
               '<span class="summary-stat-val tabular-nums" id="stat-countries">' + escapeHtml(stats.countries) + '</span>' +
               '<span class="summary-stat-label">Countries</span>' +
             '</div>' +
-            '<div class="summary-stat-box">' +
+            '<div class="summary-stat-box interactive-glow-card">' +
               '<span class="summary-stat-val tabular-nums" id="stat-depts">' + escapeHtml(stats.departments) + '</span>' +
               '<span class="summary-stat-label">Departments</span>' +
             '</div>' +
-            '<div class="summary-stat-box">' +
+            '<div class="summary-stat-box interactive-glow-card">' +
               '<span class="summary-stat-val tabular-nums" id="stat-top">' + escapeHtml(stats.topScore) + '</span>' +
               '<span class="summary-stat-label" id="stat-top-label">' + escapeHtml(sortBy ? 'Top Category Score' : 'Top Average Score') + '</span>' +
             '</div>' +
@@ -687,7 +686,7 @@
               '<label class="control-label" for="lb-sort-select">Sort By Category</label>' +
               '<select id="lb-sort-select" class="control-select">' + renderSortOptions(sortBy) + '</select>' +
             '</div>' +
-            '<button type="button" id="lb-reset-btn" class="control-reset-btn">Reset View</button>' +
+            '<button type="button" id="lb-reset-btn" class="control-reset-btn has-ripple magnetic-el">Reset View</button>' +
           '</div>' +
           '<div id="lb-results-region"></div>' +
         '</div>';
@@ -736,7 +735,6 @@
       if (statTop) statTop.textContent = String(stats.topScore);
       if (statTopLabel) statTopLabel.textContent = sortBy ? 'Top Category Score' : 'Top Average Score';
 
-      // Preserve exact calculated rank sequence (1..N) before in-page search filtering
       var rankedEntries = baseList.map(function (artist, idx) {
         return {
           artist: artist,

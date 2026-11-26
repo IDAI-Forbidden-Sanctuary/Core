@@ -5,10 +5,10 @@
     'data:image/svg+xml;charset=UTF-8,' +
     encodeURIComponent(
       '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">' +
-        '<rect width="600" height="800" fill="#070b09"/>' +
-        '<circle cx="300" cy="320" r="80" fill="#27272a"/>' +
-        '<path d="M160 610c0-88 62-148 140-148s140 60 140 148" fill="#27272a"/>' +
-        '<text x="300" y="710" text-anchor="middle" fill="#7f8781" font-family="sans-serif" font-size="22" letter-spacing="4">DIVA INDEX</text>' +
+        '<rect width="600" height="800" fill="#0c091a"/>' +
+        '<circle cx="300" cy="320" r="80" fill="#2d1f54"/>' +
+        '<path d="M160 610c0-88 62-148 140-148s140 60 140 148" fill="#2d1f54"/>' +
+        '<text x="300" y="710" text-anchor="middle" fill="#988eb8" font-family="sans-serif" font-size="22" letter-spacing="4">DIVA INDEX</text>' +
       '</svg>'
     );
 
@@ -99,7 +99,7 @@
     var galleryHtml = galleryImages
       .map(function (src, idx) {
         return (
-          '<div class="diva-modal-gallery-item">' +
+          '<div class="diva-modal-gallery-item stagger-item" style="--stagger-idx:' + idx + '">' +
             '<img src="' + escapeHtml(src) + '" alt="' + escapeHtml(artist.name) + ' editorial portrait ' + (idx + 2) + '" referrerpolicy="no-referrer" loading="lazy" data-skeleton-img="1" />' +
           '</div>'
         );
@@ -108,16 +108,21 @@
 
     var topCategory = artist.achievement && artist.achievement.category;
     var scoresHtml = categories
-      .map(function (cat) {
+      .map(function (cat, idx) {
         var scoreVal =
           artist.scores && typeof artist.scores[cat] === 'number'
-            ? artist.scores[cat]
+            ? Math.max(0, Math.min(100, artist.scores[cat]))
             : 0;
         var isTop = topCategory === cat ? ' is-top' : '';
         return (
-          '<div class="diva-score-cell' + isTop + '">' +
-            '<span class="diva-score-name" title="' + escapeHtml(cat) + '">' + escapeHtml(cat) + '</span>' +
-            '<span class="diva-score-val tabular-nums">' + escapeHtml(scoreVal) + '</span>' +
+          '<div class="diva-score-cell interactive-glow-card stagger-item' + isTop + '" style="--stagger-idx:' + (idx + 2) + '">' +
+            '<div class="diva-score-row">' +
+              '<span class="diva-score-name" title="' + escapeHtml(cat) + '">' + escapeHtml(cat) + '</span>' +
+              '<span class="diva-score-val tabular-nums">' + escapeHtml(scoreVal) + '</span>' +
+            '</div>' +
+            '<div class="diva-score-track" role="progressbar" aria-valuenow="' + escapeHtml(scoreVal) + '" aria-valuemin="0" aria-valuemax="100" aria-label="' + escapeHtml(cat) + ' score">' +
+              '<div class="diva-score-fill" data-score-target="' + escapeHtml(scoreVal) + '"></div>' +
+            '</div>' +
           '</div>'
         );
       })
@@ -148,7 +153,7 @@
                 '<span class="diva-modal-overall-score tabular-nums">' + escapeHtml(avgDisplay) + '</span>' +
                 '<span class="diva-modal-overall-label">Out of 100</span>' +
               '</div>' +
-              '<button type="button" class="diva-modal-close" aria-label="Close artist details">&times;</button>' +
+              '<button type="button" class="diva-modal-close has-ripple" aria-label="Close artist details">&times;</button>' +
             '</div>' +
           '</div>' +
           '<div class="diva-modal-body">' +
@@ -169,9 +174,16 @@
 
     var overlay = modalRoot.querySelector('.diva-modal-overlay');
     var closeBtn = modalRoot.querySelector('.diva-modal-close');
+    var fills = modalRoot.querySelectorAll('.diva-score-fill[data-score-target]');
 
     requestAnimationFrame(function () {
       if (overlay) overlay.classList.add('is-open');
+      requestAnimationFrame(function () {
+        for (var f = 0; f < fills.length; f += 1) {
+          var targetPct = fills[f].getAttribute('data-score-target') || '0';
+          fills[f].style.width = targetPct + '%';
+        }
+      });
     });
 
     if (closeBtn) {

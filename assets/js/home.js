@@ -120,7 +120,7 @@
       .map(function (mode, index) {
         var num = '0' + (index + 1);
         return (
-          '<a href="' + escapeHtml(mode.href) + '" class="mode-btn-card">' +
+          '<a href="' + escapeHtml(mode.href) + '" class="mode-btn-card interactive-glow-card has-ripple stagger-item" style="--stagger-idx:' + index + '">' +
             '<div>' +
               '<div class="mode-btn-index tabular-nums">' + num + '</div>' +
               '<div class="mode-btn-title">' + escapeHtml(mode.title) + '</div>' +
@@ -168,9 +168,9 @@
     ];
 
     var featuredHtml = featuredCards
-      .map(function (card) {
+      .map(function (card, index) {
         return (
-          '<a href="' + escapeHtml(card.href) + '" class="featured-card">' +
+          '<a href="' + escapeHtml(card.href) + '" class="featured-card interactive-glow-card has-ripple stagger-item" style="--stagger-idx:' + index + '">' +
             '<div class="featured-artwork-banner ' + card.themeClass + '">' +
               '<span class="featured-banner-icon">' + card.icon + '</span>' +
               '<span class="featured-preview-tag tabular-nums">' + escapeHtml(card.previewTag) + '</span>' +
@@ -193,14 +193,14 @@
       '<section class="hero-section">' +
         '<div class="container">' +
           '<div class="hero-inner">' +
-            '<div class="hero-editorial-pill">' +
+            '<div class="hero-editorial-pill stagger-item" style="--stagger-idx:0">' +
               '<span class="hero-pill-ornament" aria-hidden="true">&#9670;</span>' +
               '<span>International Archival Directory &middot; Ages 15&ndash;50</span>' +
             '</div>' +
-            '<h1 class="hero-headline">Curated Grace, Measured Across <em>Ten Dimensions</em>.</h1>' +
-            '<p class="hero-description">DIVA INDEX is a structured international encyclopedia profiling leading female artists across music, cinema, and sport&mdash;evaluated by craft, presence, cultural reach, and timeless poise.</p>' +
-            '<div class="hero-cta-row">' +
-              '<button id="explore-deeper-btn" type="button" class="cta-primary" aria-expanded="false" aria-controls="exploration-modes-dock">' +
+            '<h1 class="hero-headline stagger-item" style="--stagger-idx:1">Curated Grace, Measured Across <em>Ten Dimensions</em>.</h1>' +
+            '<p class="hero-description stagger-item" style="--stagger-idx:2">DIVA INDEX is a structured international encyclopedia profiling leading female artists across music, cinema, and sport&mdash;evaluated by craft, presence, cultural reach, and timeless poise.</p>' +
+            '<div class="hero-cta-row stagger-item" style="--stagger-idx:3">' +
+              '<button id="explore-deeper-btn" type="button" class="cta-primary has-ripple magnetic-el" aria-expanded="false" aria-controls="exploration-modes-dock">' +
                 '<span>Explore Deeper</span>' +
                 '<span aria-hidden="true">&darr;</span>' +
               '</button>' +
@@ -221,17 +221,17 @@
             '<p class="section-subtitle">Verified active index for female artists aged 15 to 50</p>' +
           '</div>' +
           '<div class="stats-grid">' +
-            '<div class="stat-card">' +
+            '<div class="stat-card interactive-glow-card stagger-item" style="--stagger-idx:0">' +
               '<div class="stat-value tabular-nums" data-count-target="' + escapeHtml(stats.countries) + '">0</div>' +
               '<div class="stat-label">Countries Indexed</div>' +
               '<div class="stat-note">Active national directories loaded dynamically</div>' +
             '</div>' +
-            '<div class="stat-card">' +
+            '<div class="stat-card interactive-glow-card stagger-item" style="--stagger-idx:1">' +
               '<div class="stat-value tabular-nums" data-count-target="' + escapeHtml(stats.artists) + '">0</div>' +
               '<div class="stat-label">Verified Artists</div>' +
               '<div class="stat-note">Automatically age-validated between 15 and 50</div>' +
             '</div>' +
-            '<div class="stat-card">' +
+            '<div class="stat-card interactive-glow-card stagger-item" style="--stagger-idx:2">' +
               '<div class="stat-value tabular-nums" data-count-target="' + escapeHtml(stats.departments) + '">0</div>' +
               '<div class="stat-label">Creative Departments</div>' +
               '<div class="stat-note">Normalized across stage, screen, music &amp; sport</div>' +

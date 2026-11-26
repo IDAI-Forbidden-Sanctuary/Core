@@ -38,12 +38,14 @@
     'data:image/svg+xml;charset=UTF-8,' +
     encodeURIComponent(
       '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">' +
-        '<rect width="600" height="800" fill="#070b09"/>' +
-        '<circle cx="300" cy="320" r="80" fill="#27272a"/>' +
-        '<path d="M160 610c0-88 62-148 140-148s140 60 140 148" fill="#27272a"/>' +
-        '<text x="300" y="710" text-anchor="middle" fill="#7f8781" font-family="sans-serif" font-size="22" letter-spacing="4">DIVA INDEX</text>' +
+        '<rect width="600" height="800" fill="#0c091a"/>' +
+        '<circle cx="300" cy="320" r="80" fill="#2d1f54"/>' +
+        '<path d="M160 610c0-88 62-148 140-148s140 60 140 148" fill="#2d1f54"/>' +
+        '<text x="300" y="710" text-anchor="middle" fill="#988eb8" font-family="sans-serif" font-size="22" letter-spacing="4">DIVA INDEX</text>' +
       '</svg>'
     );
+
+  var effectsWired = false;
 
   function escapeHtml(value) {
     return String(value == null ? '' : value)
@@ -109,7 +111,66 @@
   }
 
   /* =========================================================
-     Shared Navbar, Global Search & Slide-Over Drawer
+     Interactive Micro-Interactions (Glow, Magnetic Lift, Ripples)
+     ========================================================= */
+  function wireInteractiveEffects() {
+    if (effectsWired) return;
+    effectsWired = true;
+
+    var prefersReduced =
+      global.matchMedia && global.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!prefersReduced) {
+      document.addEventListener('pointermove', function (evt) {
+        var glowCard = evt.target && evt.target.closest ? evt.target.closest('.interactive-glow-card') : null;
+        if (glowCard) {
+          var rect = glowCard.getBoundingClientRect();
+          glowCard.style.setProperty('--mx', evt.clientX - rect.left + 'px');
+          glowCard.style.setProperty('--my', evt.clientY - rect.top + 'px');
+        }
+
+        var magEl = evt.target && evt.target.closest ? evt.target.closest('.magnetic-el') : null;
+        if (magEl) {
+          var mRect = magEl.getBoundingClientRect();
+          var dx = ((evt.clientX - mRect.left) / mRect.width - 0.5) * 6;
+          var dy = ((evt.clientY - mRect.top) / mRect.height - 0.5) * 6;
+          magEl.style.setProperty('--mag-x', dx.toFixed(2) + 'px');
+          magEl.style.setProperty('--mag-y', dy.toFixed(2) + 'px');
+        }
+      });
+
+      document.addEventListener('pointerout', function (evt) {
+        var magEl = evt.target && evt.target.closest ? evt.target.closest('.magnetic-el') : null;
+        if (magEl && (!evt.relatedTarget || !magEl.contains(evt.relatedTarget))) {
+          magEl.style.setProperty('--mag-x', '0px');
+          magEl.style.setProperty('--mag-y', '0px');
+        }
+      });
+    }
+
+    document.addEventListener('pointerdown', function (evt) {
+      if (prefersReduced) return;
+      var target = evt.target && evt.target.closest ? evt.target.closest('.has-ripple') : null;
+      if (!target || target.disabled) return;
+
+      var rect = target.getBoundingClientRect();
+      var size = Math.max(rect.width, rect.height) * 2;
+      var ripple = document.createElement('span');
+      ripple.className = 'diva-ripple';
+      ripple.style.width = size + 'px';
+      ripple.style.height = size + 'px';
+      ripple.style.left = evt.clientX - rect.left + 'px';
+      ripple.style.top = evt.clientY - rect.top + 'px';
+
+      target.appendChild(ripple);
+      ripple.addEventListener('animationend', function () {
+        if (ripple.parentNode) ripple.parentNode.removeChild(ripple);
+      });
+    });
+  }
+
+  /* =========================================================
+     Shared Navbar, Global Search & Scrollable Slide-Over Drawer
      ========================================================= */
   function renderNavbar() {
     var header = document.getElementById('navbar');
@@ -131,7 +192,7 @@
             '</div>' +
             '<div id="global-search-dropdown" class="search-dropdown" role="listbox" hidden></div>' +
           '</div>' +
-          '<button id="nav-menu-toggler" type="button" class="menu-toggler" aria-label="Open exploration menu" aria-expanded="false" aria-controls="diva-nav-drawer">' +
+          '<button id="nav-menu-toggler" type="button" class="menu-toggler has-ripple magnetic-el" aria-label="Open exploration menu" aria-expanded="false" aria-controls="diva-nav-drawer">' +
             '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">' +
               '<line x1="4" y1="7" x2="20" y2="7"></line>' +
               '<line x1="4" y1="12" x2="20" y2="12"></line>' +
@@ -157,7 +218,7 @@
     var linksHtml = EXPLORATION_MODES.map(function (mode) {
       var isActive = currentFile === mode.href.toLowerCase() ? ' is-active' : '';
       return (
-        '<a href="' + escapeHtml(mode.href) + '" class="drawer-link' + isActive + '">' +
+        '<a href="' + escapeHtml(mode.href) + '" class="drawer-link interactive-glow-card has-ripple' + isActive + '">' +
           '<span class="drawer-link-main">' +
             '<span class="drawer-link-title">' + escapeHtml(mode.title) + '</span>' +
             '<span class="drawer-link-sub">' + escapeHtml(mode.subtitle) + '</span>' +
@@ -179,7 +240,7 @@
       '<div>' +
         '<div class="drawer-header">' +
           '<h2 class="drawer-title">Explore Archive</h2>' +
-          '<button type="button" class="drawer-close" id="diva-drawer-close" aria-label="Close exploration menu">&times;</button>' +
+          '<button type="button" class="drawer-close has-ripple" id="diva-drawer-close" aria-label="Close exploration menu">&times;</button>' +
         '</div>' +
         '<nav class="drawer-nav">' + linksHtml + '</nav>' +
       '</div>' +
@@ -273,7 +334,7 @@
           .map(function (artist, index) {
             var thumb = (artist.images && artist.images[0]) || FALLBACK_THUMB_IMG;
             return (
-              '<button type="button" class="search-result-item" data-search-artist-idx="' + index + '">' +
+              '<button type="button" class="search-result-item has-ripple" data-search-artist-idx="' + index + '">' +
                 '<span class="search-artist-left">' +
                   '<span class="search-artist-thumb">' +
                     '<img src="' + escapeHtml(thumb) + '" alt="' + escapeHtml(artist.name) + '" referrerpolicy="no-referrer" />' +
@@ -296,7 +357,7 @@
         html += countries
           .map(function (item) {
             return (
-              '<a class="search-result-item" href="leaderboard.html?mode=country&country=' + encodeURIComponent(item.country) + '">' +
+              '<a class="search-result-item has-ripple" href="leaderboard.html?mode=country&country=' + encodeURIComponent(item.country) + '">' +
                 '<span class="search-item-title">' + escapeHtml(item.country) + '</span>' +
                 '<span class="search-item-meta tabular-nums">' + escapeHtml(item.count) + ' artists</span>' +
               '</a>'
@@ -311,7 +372,7 @@
         html += departments
           .map(function (item) {
             return (
-              '<a class="search-result-item" href="leaderboard.html?mode=department&department=' + encodeURIComponent(item.department) + '">' +
+              '<a class="search-result-item has-ripple" href="leaderboard.html?mode=department&department=' + encodeURIComponent(item.department) + '">' +
                 '<span class="search-item-title">' + escapeHtml(item.department) + '</span>' +
                 '<span class="search-item-meta tabular-nums">' + escapeHtml(item.count) + ' artists</span>' +
               '</a>'
@@ -381,7 +442,7 @@
     if (landing) {
       var quickPillsHtml = EXPLORATION_MODES.map(function (mode) {
         return (
-          '<a href="' + escapeHtml(mode.href) + '" class="footer-pill-link">' +
+          '<a href="' + escapeHtml(mode.href) + '" class="footer-pill-link has-ripple">' +
             escapeHtml(mode.title) +
           '</a>'
         );
@@ -421,7 +482,7 @@
     var btn = document.createElement('button');
     btn.id = 'diva-scroll-top';
     btn.type = 'button';
-    btn.className = 'scroll-top-btn';
+    btn.className = 'scroll-top-btn has-ripple';
     btn.setAttribute('aria-label', 'Scroll to top');
     btn.innerHTML = '&uarr;';
 
@@ -444,6 +505,7 @@
   }
 
   function initSharedComponents() {
+    wireInteractiveEffects();
     renderNavbar();
     renderFooter();
     mountScrollTopButton();
