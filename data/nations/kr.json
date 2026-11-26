@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Minji Kang",
+    "dob": "2004-05-07",
+    "department": "K-Pop",
+    "images": [
+      "https://picsum.photos/seed/diva-kr-minji-1/600/800",
+      "https://picsum.photos/seed/diva-kr-minji-2/600/800",
+      "https://picsum.photos/seed/diva-kr-minji-3/600/800",
+      "https://picsum.photos/seed/diva-kr-minji-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 91,
+      "Facial Aesthetics": 96,
+      "Fitness & Physique": 89,
+      "Aura & Charisma": 94,
+      "Fashion & Styling": 95,
+      "Global Popularity": 93,
+      "Visual Appeal & Expression": 95,
+      "Persona & Grace": 92,
+      "Cultural Influence": 90,
+      "Versatility & Consistency": 89
+    }
+  },
+  {
+    "name": "Seo-yeon Han",
+    "dob": "1996-11-18",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://picsum.photos/seed/diva-kr-seoyeon-1/600/800",
+      "https://picsum.photos/seed/diva-kr-seoyeon-2/600/800",
+      "https://picsum.photos/seed/diva-kr-seoyeon-3/600/800",
+      "https://picsum.photos/seed/diva-kr-seoyeon-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 96,
+      "Facial Aesthetics": 94,
+      "Fitness & Physique": 87,
+      "Aura & Charisma": 95,
+      "Fashion & Styling": 92,
+      "Global Popularity": 91,
+      "Visual Appeal & Expression": 97,
+      "Persona & Grace": 96,
+      "Cultural Influence": 93,
+      "Versatility & Consistency": 95
+    }
+  },
+  {
+    "name": "Yuna Shin",
+    "dob": "2003-12-09",
+    "department": "K-Pop",
+    "images": [
+      "https://picsum.photos/seed/diva-kr-yuna-1/600/800",
+      "https://picsum.photos/seed/diva-kr-yuna-2/600/800",
+      "https://picsum.photos/seed/diva-kr-yuna-3/600/800",
+      "https://picsum.photos/seed/diva-kr-yuna-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 90,
+      "Facial Aesthetics": 95,
+      "Fitness & Physique": 94,
+      "Aura & Charisma": 93,
+      "Fashion & Styling": 91,
+      "Global Popularity": 89,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 88,
+      "Cultural Influence": 87,
+      "Versatility & Consistency": 89
+    }
+  },
+  {
+    "name": "Yeon-koung Kim",
+    "dob": "1988-02-26",
+    "department": "Sports",
+    "images": [
+      "https://picsum.photos/seed/diva-kr-yeonkoung-1/600/800",
+      "https://picsum.photos/seed/diva-kr-yeonkoung-2/600/800",
+      "https://picsum.photos/seed/diva-kr-yeonkoung-3/600/800",
+      "https://picsum.photos/seed/diva-kr-yeonkoung-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 98,
+      "Facial Aesthetics": 84,
+      "Fitness & Physique": 98,
+      "Aura & Charisma": 96,
+      "Fashion & Styling": 83,
+      "Global Popularity": 88,
+      "Visual Appeal & Expression": 89,
+      "Persona & Grace": 95,
+      "Cultural Influence": 96,
+      "Versatility & Consistency": 97
+    }
+  },
+  {
+    "name": "Hye-ja Choi",
+    "dob": "1968-04-12",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://picsum.photos/seed/diva-kr-hyeja-1/600/800",
+      "https://picsum.photos/seed/diva-kr-hyeja-2/600/800",
+      "https://picsum.photos/seed/diva-kr-hyeja-3/600/800",
+      "https://picsum.photos/seed/diva-kr-hyeja-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 99,
+      "Facial Aesthetics": 82,
+      "Fitness & Physique": 76,
+      "Aura & Charisma": 94,
+      "Fashion & Styling": 85,
+      "Global Popularity": 81,
+      "Visual Appeal & Expression": 95,
+      "Persona & Grace": 97,
+      "Cultural Influence": 94,
+      "Versatility & Consistency": 96
+    }
+  }
+]

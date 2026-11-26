@@ -1,0 +1,6 @@
+{
+  "name": "DIVA INDEX",
+  "description": "A 100% static, DOM-driven Global Female Artist Encyclopedia & Leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

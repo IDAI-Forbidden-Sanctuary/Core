@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Sabrina Carpenter",
+    "dob": "1999-05-11",
+    "department": "Music & Dance",
+    "images": [
+      "https://picsum.photos/seed/diva-us-sabrina-1/600/800",
+      "https://picsum.photos/seed/diva-us-sabrina-2/600/800",
+      "https://picsum.photos/seed/diva-us-sabrina-3/600/800",
+      "https://picsum.photos/seed/diva-us-sabrina-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 92,
+      "Facial Aesthetics": 94,
+      "Fitness & Physique": 89,
+      "Aura & Charisma": 95,
+      "Fashion & Styling": 95,
+      "Global Popularity": 97,
+      "Visual Appeal & Expression": 94,
+      "Persona & Grace": 91,
+      "Cultural Influence": 94,
+      "Versatility & Consistency": 92
+    }
+  },
+  {
+    "name": "Zendaya Coleman",
+    "dob": "1996-09-01",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://picsum.photos/seed/diva-us-zendaya-1/600/800",
+      "https://picsum.photos/seed/diva-us-zendaya-2/600/800",
+      "https://picsum.photos/seed/diva-us-zendaya-3/600/800",
+      "https://picsum.photos/seed/diva-us-zendaya-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 95,
+      "Facial Aesthetics": 95,
+      "Fitness & Physique": 93,
+      "Aura & Charisma": 97,
+      "Fashion & Styling": 99,
+      "Global Popularity": 98,
+      "Visual Appeal & Expression": 96,
+      "Persona & Grace": 97,
+      "Cultural Influence": 96,
+      "Versatility & Consistency": 95
+    }
+  },
+  {
+    "name": "Simone Biles",
+    "dob": "1997-03-14",
+    "department": "Sports",
+    "images": [
+      "https://picsum.photos/seed/diva-us-simone-1/600/800",
+      "https://picsum.photos/seed/diva-us-simone-2/600/800",
+      "https://picsum.photos/seed/diva-us-simone-3/600/800",
+      "https://picsum.photos/seed/diva-us-simone-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 99,
+      "Facial Aesthetics": 87,
+      "Fitness & Physique": 100,
+      "Aura & Charisma": 95,
+      "Fashion & Styling": 86,
+      "Global Popularity": 96,
+      "Visual Appeal & Expression": 91,
+      "Persona & Grace": 96,
+      "Cultural Influence": 98,
+      "Versatility & Consistency": 98
+    }
+  },
+  {
+    "name": "Billie Eilish",
+    "dob": "2001-12-18",
+    "department": "Music & Dance",
+    "images": [
+      "https://picsum.photos/seed/diva-us-billie-1/600/800",
+      "https://picsum.photos/seed/diva-us-billie-2/600/800",
+      "https://picsum.photos/seed/diva-us-billie-3/600/800",
+      "https://picsum.photos/seed/diva-us-billie-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 96,
+      "Facial Aesthetics": 91,
+      "Fitness & Physique": 86,
+      "Aura & Charisma": 95,
+      "Fashion & Styling": 93,
+      "Global Popularity": 98,
+      "Visual Appeal & Expression": 92,
+      "Persona & Grace": 90,
+      "Cultural Influence": 97,
+      "Versatility & Consistency": 95
+    }
+  },
+  {
+    "name": "Olivia Miller",
+    "dob": "2014-09-22",
+    "department": "Music & Dance",
+    "images": [
+      "https://picsum.photos/seed/diva-us-olivia-1/600/800",
+      "https://picsum.photos/seed/diva-us-olivia-2/600/800",
+      "https://picsum.photos/seed/diva-us-olivia-3/600/800",
+      "https://picsum.photos/seed/diva-us-olivia-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 85,
+      "Facial Aesthetics": 88,
+      "Fitness & Physique": 84,
+      "Aura & Charisma": 86,
+      "Fashion & Styling": 85,
+      "Global Popularity": 80,
+      "Visual Appeal & Expression": 87,
+      "Persona & Grace": 86,
+      "Cultural Influence": 78,
+      "Versatility & Consistency": 84
+    }
+  }
+]

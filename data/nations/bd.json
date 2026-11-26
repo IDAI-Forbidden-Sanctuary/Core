@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Mehazabien Chowdhury",
+    "dob": "1991-04-19",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://picsum.photos/seed/diva-bd-mehazabien-1/600/800",
+      "https://picsum.photos/seed/diva-bd-mehazabien-2/600/800",
+      "https://picsum.photos/seed/diva-bd-mehazabien-3/600/800",
+      "https://picsum.photos/seed/diva-bd-mehazabien-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 94,
+      "Facial Aesthetics": 95,
+      "Fitness & Physique": 88,
+      "Aura & Charisma": 93,
+      "Fashion & Styling": 94,
+      "Global Popularity": 86,
+      "Visual Appeal & Expression": 95,
+      "Persona & Grace": 95,
+      "Cultural Influence": 91,
+      "Versatility & Consistency": 93
+    }
+  },
+  {
+    "name": "Jaya Ahsan",
+    "dob": "1983-07-01",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://picsum.photos/seed/diva-bd-jaya-1/600/800",
+      "https://picsum.photos/seed/diva-bd-jaya-2/600/800",
+      "https://picsum.photos/seed/diva-bd-jaya-3/600/800",
+      "https://picsum.photos/seed/diva-bd-jaya-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 98,
+      "Facial Aesthetics": 93,
+      "Fitness & Physique": 90,
+      "Aura & Charisma": 96,
+      "Fashion & Styling": 95,
+      "Global Popularity": 88,
+      "Visual Appeal & Expression": 96,
+      "Persona & Grace": 98,
+      "Cultural Influence": 95,
+      "Versatility & Consistency": 97
+    }
+  },
+  {
+    "name": "Tasnia Farin",
+    "dob": "1998-01-30",
+    "department": "Cinema & Drama",
+    "images": [
+      "https://picsum.photos/seed/diva-bd-farin-1/600/800",
+      "https://picsum.photos/seed/diva-bd-farin-2/600/800",
+      "https://picsum.photos/seed/diva-bd-farin-3/600/800",
+      "https://picsum.photos/seed/diva-bd-farin-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 91,
+      "Facial Aesthetics": 92,
+      "Fitness & Physique": 87,
+      "Aura & Charisma": 90,
+      "Fashion & Styling": 90,
+      "Global Popularity": 84,
+      "Visual Appeal & Expression": 92,
+      "Persona & Grace": 93,
+      "Cultural Influence": 87,
+      "Versatility & Consistency": 91
+    }
+  },
+  {
+    "name": "Xefer Rahman",
+    "dob": "1996-08-14",
+    "department": "Music & Dance",
+    "images": [
+      "https://picsum.photos/seed/diva-bd-xefer-1/600/800",
+      "https://picsum.photos/seed/diva-bd-xefer-2/600/800",
+      "https://picsum.photos/seed/diva-bd-xefer-3/600/800",
+      "https://picsum.photos/seed/diva-bd-xefer-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 90,
+      "Facial Aesthetics": 89,
+      "Fitness & Physique": 88,
+      "Aura & Charisma": 92,
+      "Fashion & Styling": 93,
+      "Global Popularity": 85,
+      "Visual Appeal & Expression": 90,
+      "Persona & Grace": 88,
+      "Cultural Influence": 89,
+      "Versatility & Consistency": 90
+    }
+  },
+  {
+    "name": "Nigar Sultana Joty",
+    "dob": "1997-08-01",
+    "department": "Sports",
+    "images": [
+      "https://picsum.photos/seed/diva-bd-joty-1/600/800",
+      "https://picsum.photos/seed/diva-bd-joty-2/600/800",
+      "https://picsum.photos/seed/diva-bd-joty-3/600/800",
+      "https://picsum.photos/seed/diva-bd-joty-4/600/800"
+    ],
+    "scores": {
+      "Performance & Craft": 94,
+      "Facial Aesthetics": 86,
+      "Fitness & Physique": 95,
+      "Aura & Charisma": 91,
+      "Fashion & Styling": 82,
+      "Global Popularity": 83,
+      "Visual Appeal & Expression": 87,
+      "Persona & Grace": 92,
+      "Cultural Influence": 92,
+      "Versatility & Consistency": 93
+    }
+  }
+]
