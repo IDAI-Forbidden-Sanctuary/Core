@@ -53,9 +53,6 @@ diva-index/
 └── data/
     ├── countries.json       # Country-to-JSON Filename Manifest
     └── nations/             # Country-Specific Artist Archives
-        ├── kr.json
-        ├── bd.json
-        └── us.json
 ```
 
 ---
